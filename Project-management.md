@@ -1,4 +1,6 @@
-# Welcome 
+# Welcome
+## Engineering Exploration 
+### Team member details
 | Name | Roll No.| Branch | Hobbies | Address |
 |------|---------|--------|---------|---------|
 | Jayesh Shetti | 237 | Mechanical | Table tennis | Hubli | 
