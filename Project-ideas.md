@@ -1,0 +1,4 @@
+| Sl. No. | Idea | Working/Function | Components | Mechanism/Principle | Link | Roll No. | Name |
+|---------|------|------------------|------------|---------------------|------|----------|------|
+| 1 | Underwater detecting | SONAR | Propeller, motor, thermocol,| Reflection of sound waves | https://www.physics-and-radio-electronics.com/blog/sonar-or-sound-navigation-and-ranging/ | 237 | Jayesh |
+| 2 | Solar powered chargers | Usage of solar energy | Solar panels, solar charge controller, charge controller adapter cables | Law of conservation of energy, Photoelectric effect | http://vhiyyajalaio.blogspot.com/2017/01/conservation-of-energy-what-is-law-of.html, https://thelandscapeofreality.com/2015/08/09/the-mystery-of-wave-particle-duality | 237 | Jayesh |   
